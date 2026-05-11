@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AbiLearn | Class 10 CBSE Learning Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <div class="logo-fallback">🦉</div>
+        <div>
+          <h1>AbiLearn</h1>
+          <p>CBSE Class 10</p>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a class="active" href="#home">Home</a>
+        <div class="dropdown">
+          <button class="dropbtn">Subjects ▾</button>
+          <div class="dropdown-content">
+            <a href="#science">Science</a>
+            <a href="#math">Maths</a>
+            <a href="#english">English</a>
+            <a href="#social">Social Science</a>
+          </div>
+        </div>
+        <a href="#ai">AI Doubt Solver</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+      <div class="auth-buttons">
+        <button class="btn btn-ghost">Login</button>
+        <button class="btn btn-primary">Sign Up</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-left">
+        <span class="pill">CBSE Aligned • Grade 10 • PYQ Focused</span>
+        <h2>Score higher with <span>point-by-point</span> study + instant AI doubt solving.</h2>
+        <p>AbiLearn helps you revise faster with exam-focused notes, formulas, question banks, PYQs, and chapter-wise summaries across Maths, Science, English, and Social Science.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary">Start Learning</button>
+          <button class="btn btn-ghost">See Demo</button>
+        </div>
+        <div class="social-proof">
+          <div><strong>50K+</strong><span>students</span></div>
+          <div><strong>92%</strong><span>improved marks</span></div>
+          <div><strong>24/7</strong><span>AI support</span></div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="mockup">
+          <h3>AI Demo Preview</h3>
+          <div class="chat-window">
+            <p class="q">Q: Explain magnetic effects of current in points.</p>
+            <p class="a">A: 1) Electric current creates magnetic field. 2) Field direction from right-hand thumb rule. 3) Stronger current means stronger field. 4) Solenoid behaves like bar magnet. 5) Basis of electric motor.</p>
+            <p id="typing">AbiLearn AI is typing<span class="dot">.</span><span class="dot">.</span><span class="dot">.</span></p>
+          </div>
+          <div class="chips">
+            <button>Give me PYQs</button><button>Short notes</button><button>NCERT answer</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="subjects container">
+      <h3>Choose Subject & Start in 1 Click</h3>
+      <div class="grid">
+        <article id="science" class="card">
+          <h4>Science</h4>
+          <ul><li>Formula Sheet</li><li>Important Notes</li><li>Practice Questions</li><li>PYQs</li><li>Most Important Topics</li><li>Ncert Solutions</li><li>Summary</li></ul>
+          <div class="meta"><span>16 Chapters</span><span>420 Questions</span></div>
+          <div class="progress"><span style="width: 35%"></span></div>
+          <button class="btn btn-primary">Continue Learning</button>
+        </article>
+        <article id="math" class="card">
+          <h4>Maths</h4>
+          <ul><li>Formula Sheet</li><li>Question Bank</li><li>Question</li><li>PYQs</li><li>Summary</li></ul>
+          <div class="meta"><span>15 Chapters</span><span>600 Questions</span></div>
+          <div class="progress"><span style="width: 52%"></span></div>
+          <button class="btn btn-primary">Continue Learning</button>
+        </article>
+        <article id="english" class="card">
+          <h4>English</h4>
+          <ul><li>First Flight</li><li>Footprints Without Feet</li><li>Grammar</li><li>Reading</li><li>Writing</li><li>PYQs</li><li>Summary</li></ul>
+          <div class="meta"><span>22 Units</span><span>310 Questions</span></div>
+          <div class="progress"><span style="width: 28%"></span></div>
+          <button class="btn btn-primary">Continue Learning</button>
+        </article>
+        <article id="social" class="card">
+          <h4>Social Science</h4>
+          <ul><li>Important Notes</li><li>Practice Questions</li><li>Maps</li><li>PYQs</li><li>Summary</li></ul>
+          <div class="meta"><span>20 Chapters</span><span>455 Questions</span></div>
+          <div class="progress"><span style="width: 41%"></span></div>
+          <button class="btn btn-primary">Continue Learning</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="ai" class="ai-section container">
+      <h3>Ask AbiLearn AI (Point-by-Point Answers)</h3>
+      <p>Every answer is structured step-by-step for quick exam revision.</p>
+    </section>
+
+    <section id="reviews" class="trust container">
+      <h3>Trusted by Class 10 Students</h3>
+      <div class="testimonials">
+        <blockquote>“I improved from 72% to 89% using PYQs + summaries.” <cite>— Riya, Delhi</cite></blockquote>
+        <blockquote>“Fast doubts solved in simple points before exams.” <cite>— Aarav, Jaipur</cite></blockquote>
+      </div>
+      <div class="badges"><span>✅ CBSE Aligned</span><span>🔒 Secure Learning</span></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><h4>AbiLearn</h4><p>Learning made exam-ready.</p></div>
+      <div><h5>Company</h5><a href="#">About</a><a href="#">Careers</a></div>
+      <div><h5>Quick Links</h5><a href="#science">Science</a><a href="#math">Maths</a></div>
+      <div><h5>Contact</h5><a href="mailto:hello@abilearn.in">hello@abilearn.in</a></div>
+    </div>
+    <p class="copy">© 2026 AbiLearn. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
